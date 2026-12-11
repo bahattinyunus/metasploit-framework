@@ -51,6 +51,14 @@ To contribute to Metasploit:
 2. **Clone the Repository:** Obtain the source code from the official repository.
 3. **Submit a Pull Request:** After making changes, submit a pull request for review. Additional details can be found in the [Contributing Guide](https://github.com/rapid7/metasploit-framework/blob/master/CONTRIBUTING.md).
 
+<!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
-  <sub>Design by <strong>Arat Dynamics</strong></sub>
+  <a href="https://github.com/ARAT-DYNAMICS">
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Software & Open Source" />
+  </a>
 </p>
+
+<p align="center">
+  <sub>Designed &amp; engineered by <strong><a href="https://github.com/ARAT-DYNAMICS">Arat Dynamics</a></strong> · Bahattin Yunus ÇETİN</sub>
+</p>
+<!-- /ARAT-DYNAMICS-BRAND -->
